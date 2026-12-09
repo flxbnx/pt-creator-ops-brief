@@ -3,42 +3,75 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Peptide Tracker · Playbook Launch Kit (Nano Banana Graphics)</title>
+<title>Peptide Tracker · Playbook Launch Kit (7 Graphics + 26s Video)</title>
 <link rel="icon" href="../brand/pt-icon-512.png" />
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
   body{
     font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter",sans-serif;
-    background:#0b0e18;color:#f3f2fb;min-height:100vh;padding:36px 20px 64px;
-    background-image:radial-gradient(ellipse 900px 420px at 50% -10%, rgba(154,138,232,0.22), transparent 70%);
+    background:#090b14;color:#f3f2fb;min-height:100vh;padding:32px 20px 72px;
+    background-image:
+      radial-gradient(ellipse 960px 460px at 50% -10%, rgba(167,139,250,0.22), transparent 72%),
+      radial-gradient(ellipse 680px 380px at 85% 20%, rgba(74,222,128,0.08), transparent 70%);
   }
   .wrap{max-width:1240px;margin:0 auto}
-  header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-bottom:28px;border-bottom:1px solid rgba(255,255,255,0.10);padding-bottom:20px}
+  header{
+    display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;
+    margin-bottom:26px;border-bottom:1px solid rgba(255,255,255,0.10);padding-bottom:20px;
+  }
   .brand{display:flex;align-items:center;gap:14px}
-  .brand img{width:46px;height:46px;border-radius:11px;box-shadow:0 8px 24px rgba(0,0,0,0.45)}
+  .brand img{width:48px;height:48px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,0.5),0 0 24px rgba(167,139,250,0.28)}
   h1{font-size:24px;font-weight:800;letter-spacing:-0.025em}
   .sub{font-size:14px;color:rgba(232,230,247,0.72);margin-top:3px}
   .links{display:flex;gap:10px;flex-wrap:wrap}
   .btn{
     display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:10px;
     background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.15);
-    color:#fff;text-decoration:none;font-size:13px;font-weight:600;transition:background .15s;
+    color:#fff;text-decoration:none;font-size:13px;font-weight:600;transition:all .15s;
   }
-  .btn:hover{background:rgba(167,139,250,0.22);border-color:rgba(167,139,250,0.45)}
-  .btn.primary{background:rgba(15,48,34,0.8);border-color:rgba(74,222,128,0.45);color:#bbf7d0}
+  .btn:hover{background:rgba(167,139,250,0.22);border-color:rgba(167,139,250,0.48)}
+  .btn.primary{background:rgba(15,48,34,0.84);border-color:rgba(74,222,128,0.48);color:#bbf7d0}
+  .btn.violet{background:rgba(52,36,96,0.88);border-color:rgba(167,139,250,0.55);color:#f3e8ff}
+  .video-hero{
+    background:rgba(16,20,35,0.88);border:1px solid rgba(167,139,250,0.34);border-radius:20px;
+    overflow:hidden;margin-bottom:28px;
+    box-shadow:0 28px 68px rgba(0,0,0,0.58),0 0 48px rgba(167,139,250,0.14);
+  }
+  .video-shell{background:#05070e;position:relative}
+  .video-shell video{width:100%;max-height:640px;display:block;background:#05070e}
+  .video-bar{
+    padding:18px 22px;display:flex;align-items:center;justify-content:space-between;
+    gap:16px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,0.08);
+  }
+  .pill-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+  .pill{
+    font-size:11.5px;font-weight:700;padding:4px 10px;border-radius:999px;
+    background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.14);color:#e4e2f5;
+  }
+  .pill.green{background:rgba(15,48,34,0.82);border-color:rgba(74,222,128,0.42);color:#bbf7d0}
+  .section-head{
+    display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:10px;
+    margin:6px 0 16px;
+  }
+  .section-head h2{font-size:18px;font-weight:800;letter-spacing:-0.02em}
+  .section-head span{font-size:13px;color:rgba(232,230,247,0.68)}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(520px,1fr));gap:22px}
   @media(max-width:600px){.grid{grid-template-columns:1fr}}
   .card{
-    background:rgba(19,23,38,0.82);border:1px solid rgba(255,255,255,0.12);border-radius:16px;
-    overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,0.45);
+    background:rgba(19,23,38,0.84);border:1px solid rgba(255,255,255,0.12);border-radius:16px;
+    overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,0.45);transition:border-color .15s;
   }
+  .card:hover{border-color:rgba(167,139,250,0.42)}
   .card a.imgwrap{display:block;background:#080a12}
   .card img{width:100%;height:auto;display:block}
   .meta{padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-  .meta h2{font-size:15px;font-weight:700}
+  .meta h3{font-size:15px;font-weight:700}
   .meta p{font-size:12.5px;color:rgba(232,230,247,0.70);margin-top:2px}
-  .dl{font-size:12.5px;font-weight:600;color:#c4b5fd;text-decoration:none;padding:6px 11px;border-radius:8px;border:1px solid rgba(196,181,253,0.32);white-space:nowrap}
-  .dl:hover{background:rgba(196,181,253,0.14)}
+  .dl{
+    font-size:12.5px;font-weight:600;color:#c4b5fd;text-decoration:none;
+    padding:6px 11px;border-radius:8px;border:1px solid rgba(196,181,253,0.34);white-space:nowrap;
+  }
+  .dl:hover{background:rgba(196,181,253,0.16)}
 </style>
 </head>
 <body>
@@ -47,43 +80,91 @@
     <div class="brand">
       <img src="../brand/pt-icon-512.png" alt="Peptide Tracker" />
       <div>
-        <h1>Playbook Launch Kit · Nano Banana Walkthrough Pack</h1>
-        <div class="sub">Click any image to view full resolution or download directly.</div>
+        <h1>Playbook Launch Kit · 7 Graphics + 26s Walkthrough Video</h1>
+        <div class="sub">Brand-matched cosmic twilight indigo · lavender aurora · adherence emerald — ready for Discord, WhatsApp &amp; SideShift.</div>
       </div>
     </div>
     <div class="links">
       <a class="btn primary" href="https://orchid-flight-bcf.notion.site/Peptide-Tracker-Creator-Playbook-4312f095f1cb8146b7e6d87699522b07" target="_blank">Open Creator Playbook ↗</a>
       <a class="btn" href="https://orchid-flight-bcf.notion.site/Mobile-Quick-View-4312f095f1cb81329822f1311a8f4a1a" target="_blank">Mobile Quick View ↗</a>
+      <a class="btn" href="https://orchid-flight-bcf.notion.site/42b2f095f1cb81ecbf35e5ef0242593d" target="_blank">Prepared Assets ↗</a>
       <a class="btn" href="https://discord.com/channels/1568639135651201074/1580141197316329562/1580348810943529258" target="_blank">Pinned Discord Post ↗</a>
     </div>
   </header>
+
+  <section class="video-hero" aria-label="26-Second Animated Playbook Walkthrough Video">
+    <div class="video-shell">
+      <video controls playsinline preload="metadata" poster="01_playbook_hero_walkthrough.jpg">
+        <source src="playbook-walkthrough-full-26s.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="video-bar">
+      <div>
+        <h2 style="font-size:18px;font-weight:800;letter-spacing:-0.02em;">26-Second Full Playbook Walkthrough (All 6 Sections + Branded Outro)</h2>
+        <p style="font-size:13.5px;color:rgba(232,230,247,0.74);margin-top:4px;">Rendered via HyperFrames (1920×1080 @ 30fps, 14/14 contrast check passed). Silent autoplay-ready for Discord &amp; WhatsApp.</p>
+        <div class="pill-row">
+          <span class="pill green">7.5 MB · Discord &lt;10 MB Native Upload</span>
+          <span class="pill">26.0s · 8 Animated Scenes</span>
+          <span class="pill">Zero Compliance Flags · Official Branding</span>
+        </div>
+      </div>
+      <a class="btn violet" href="playbook-walkthrough-full-26s.mp4" download="Peptide-Tracker-Playbook-Walkthrough-26s.mp4">Download MP4 (7.5 MB) ↓</a>
+    </div>
+  </section>
+
+  <div class="section-head">
+    <h2>All 7 Nano Banana Walkthrough Graphics (1344×756 HD)</h2>
+    <span>Click any image to open full resolution · Slides 1–4 are pinned in #📌-start-here · Slides 5–7 ready to drop</span>
+  </div>
+
   <div class="grid">
     <div class="card">
-      <a class="imgwrap" href="01_playbook_hero_walkthrough.jpg" target="_blank"><img src="01_playbook_hero_walkthrough.jpg" alt="Hero Walkthrough" /></a>
+      <a class="imgwrap" href="01_playbook_hero_walkthrough.jpg" target="_blank"><img src="01_playbook_hero_walkthrough.jpg" alt="01 Hero Walkthrough" /></a>
       <div class="meta">
-        <div><h2>01 · Hero Walkthrough (Desktop + Mobile)</h2><p>Annotated Playbook hero &amp; 1-tap Mobile Quick View</p></div>
+        <div><h3>01 · Hero Walkthrough (Desktop + Mobile)</h3><p>Annotated Playbook hero &amp; 1-tap Mobile Quick View</p></div>
         <a class="dl" href="01_playbook_hero_walkthrough.jpg" download>Download JPG</a>
       </div>
     </div>
     <div class="card">
-      <a class="imgwrap" href="02_playbook_3step_workflow_arrows.jpg" target="_blank"><img src="02_playbook_3step_workflow_arrows.jpg" alt="3-Step Workflow" /></a>
+      <a class="imgwrap" href="02_playbook_3step_workflow_arrows.jpg" target="_blank"><img src="02_playbook_3step_workflow_arrows.jpg" alt="02 3-Step Workflow" /></a>
       <div class="meta">
-        <div><h2>02 · 3-Step Workflow With Arrows</h2><p>Clean handle → film 7–20s → Drive folder + pre-check + human ✅</p></div>
+        <div><h3>02 · Section 1 · 3-Step Workflow With Arrows</h3><p>Clean handle → film 7–20s → Drive folder + pre-check + human ✅</p></div>
         <a class="dl" href="02_playbook_3step_workflow_arrows.jpg" download>Download JPG</a>
       </div>
     </div>
     <div class="card">
-      <a class="imgwrap" href="03_platform_cta_cheat_sheet.jpg" target="_blank"><img src="03_platform_cta_cheat_sheet.jpg" alt="Platform CTA Cheat Sheet" /></a>
+      <a class="imgwrap" href="03_platform_cta_cheat_sheet.jpg" target="_blank"><img src="03_platform_cta_cheat_sheet.jpg" alt="03 Platform CTA Cheat Sheet" /></a>
       <div class="meta">
-        <div><h2>03 · Platform-Safe CTA Cheat Sheet</h2><p>TikTok vs IG Auto-DM vs YT Shorts + universal spoken CTA</p></div>
+        <div><h3>03 · Section 2 · Platform-Safe CTA Cheat Sheet</h3><p>TikTok vs IG Auto-DM vs YT Shorts + universal spoken CTA</p></div>
         <a class="dl" href="03_platform_cta_cheat_sheet.jpg" download>Download JPG</a>
       </div>
     </div>
     <div class="card">
-      <a class="imgwrap" href="04_assets_and_studio_remix_spotlight.jpg" target="_blank"><img src="04_assets_and_studio_remix_spotlight.jpg" alt="Assets + Free 1->3 Studio Remix" /></a>
+      <a class="imgwrap" href="04_assets_and_studio_remix_spotlight.jpg" target="_blank"><img src="04_assets_and_studio_remix_spotlight.jpg" alt="04 Assets and Studio Remix" /></a>
       <div class="meta">
-        <div><h2>04 · No-Login Assets + Free 1→3 Studio Remix</h2><p>Cleared screens ZIP + drop 1 clean clip → get 3 ready cuts</p></div>
+        <div><h3>04 · Section 3 · No-Login Assets + Free 1→3 Remix</h3><p>Cleared screens ZIP + drop 1 clean clip → get 3 ready cuts</p></div>
         <a class="dl" href="04_assets_and_studio_remix_spotlight.jpg" download>Download JPG</a>
+      </div>
+    </div>
+    <div class="card">
+      <a class="imgwrap" href="05_viral_playbook_6_techniques.jpg" target="_blank"><img src="05_viral_playbook_6_techniques.jpg" alt="05 6 Proven Viral Plays" /></a>
+      <div class="meta">
+        <div><h3>05 · Section 4 · 6 Proven Viral Plays (Dec 2026)</h3><p>Live 3.87M / 622K winners — 7s Question Loop, Notes Graveyard &amp; more</p></div>
+        <a class="dl" href="05_viral_playbook_6_techniques.jpg" download>Download JPG</a>
+      </div>
+    </div>
+    <div class="card">
+      <a class="imgwrap" href="06_hooks_scripts_teleprompter.jpg" target="_blank"><img src="06_hooks_scripts_teleprompter.jpg" alt="06 20 Hooks and 20 Scripts" /></a>
+      <div class="meta">
+        <div><h3>06 · Section 5 · 20 Hooks + 20 Teleprompter Scripts</h3><p>5 hook categories, 7s–25s plug-and-play scripts &amp; submission template</p></div>
+        <a class="dl" href="06_hooks_scripts_teleprompter.jpg" download>Download JPG</a>
+      </div>
+    </div>
+    <div class="card">
+      <a class="imgwrap" href="07_discord_hub_and_checklist.jpg" target="_blank"><img src="07_discord_hub_and_checklist.jpg" alt="07 Discord Hub and 10s Checklist" /></a>
+      <div class="meta">
+        <div><h3>07 · Section 6 · 5 Discord Channels + IG Auto-DM + Checklist</h3><p>Exact channel map, 60-second SideChat setup &amp; 10-second pre-post check</p></div>
+        <a class="dl" href="07_discord_hub_and_checklist.jpg" download>Download JPG</a>
       </div>
     </div>
   </div>
