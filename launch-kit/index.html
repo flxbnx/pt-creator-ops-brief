@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Peptide Tracker · Playbook Launch Kit (7 Graphics + 26s Video)</title>
+<title>Peptide Tracker · Playbook Launch Kit (Claudia Walkthrough + 7 Graphics)</title>
 <link rel="icon" href="../brand/pt-icon-512.png" />
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
@@ -33,9 +33,9 @@
   .btn.primary{background:rgba(15,48,34,0.84);border-color:rgba(74,222,128,0.48);color:#bbf7d0}
   .btn.violet{background:rgba(52,36,96,0.88);border-color:rgba(167,139,250,0.55);color:#f3e8ff}
   .video-hero{
-    background:rgba(16,20,35,0.88);border:1px solid rgba(167,139,250,0.34);border-radius:20px;
-    overflow:hidden;margin-bottom:28px;
-    box-shadow:0 28px 68px rgba(0,0,0,0.58),0 0 48px rgba(167,139,250,0.14);
+    background:rgba(16,20,35,0.88);border:1px solid rgba(74,222,128,0.42);border-radius:20px;
+    overflow:hidden;margin-bottom:22px;
+    box-shadow:0 28px 68px rgba(0,0,0,0.58),0 0 48px rgba(167,139,250,0.16);
   }
   .video-shell{background:#05070e;position:relative}
   .video-shell video{width:100%;max-height:640px;display:block;background:#05070e}
@@ -49,14 +49,15 @@
     background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.14);color:#e4e2f5;
   }
   .pill.green{background:rgba(15,48,34,0.82);border-color:rgba(74,222,128,0.42);color:#bbf7d0}
+  .alt-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:18px;margin-bottom:32px}
   .section-head{
     display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:10px;
-    margin:6px 0 16px;
+    margin:8px 0 16px;
   }
   .section-head h2{font-size:18px;font-weight:800;letter-spacing:-0.02em}
   .section-head span{font-size:13px;color:rgba(232,230,247,0.68)}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(520px,1fr));gap:22px}
-  @media(max-width:600px){.grid{grid-template-columns:1fr}}
+  @media(max-width:600px){.grid,.alt-row{grid-template-columns:1fr}}
   .card{
     background:rgba(19,23,38,0.84);border:1px solid rgba(255,255,255,0.12);border-radius:16px;
     overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,0.45);transition:border-color .15s;
@@ -80,7 +81,7 @@
     <div class="brand">
       <img src="../brand/pt-icon-512.png" alt="Peptide Tracker" />
       <div>
-        <h1>Playbook Launch Kit · 7 Graphics + 26s Walkthrough Video</h1>
+        <h1>Playbook Launch Kit · Claudia Walkthrough + 7 Graphics</h1>
         <div class="sub">Brand-matched cosmic twilight indigo · lavender aurora · adherence emerald — ready for Discord, WhatsApp &amp; SideShift.</div>
       </div>
     </div>
@@ -92,62 +93,56 @@
     </div>
   </header>
 
-  <section id="voice-tests" style="margin-bottom:28px" aria-label="11-Second Voice and Carved Music A/B Test">
-    <div class="section-head">
-      <h2>Voice + Music A/B Test (11s Preview Slice · Scenes 1–2 Only)</h2>
-      <span>Gemini 3.8 Flash TTS (peptide-tracker-media credits) + Free Curated HeyGen Music + HyperFrames Voiceover Carve</span>
-    </div>
-    <div class="grid">
-      <div class="card" style="border-color:rgba(74,222,128,0.36)">
-        <div class="video-shell">
-          <video controls playsinline preload="metadata" poster="01_playbook_hero_walkthrough.jpg">
-            <source src="playbook-voice-test-gemini-11s.mp4" type="video/mp4" />
-          </video>
-        </div>
-        <div class="meta">
-          <div>
-            <h3>Take A · Gemini Kore (Warm, Crisp Host · 11.5s)</h3>
-            <p>Clean studio pacing + dynamic voiceover-carved music bed (-19 dB duck under speech)</p>
-          </div>
-          <a class="dl" href="playbook-voice-test-gemini-11s.mp4" download>Download MP4</a>
-        </div>
-      </div>
-      <div class="card" style="border-color:rgba(167,139,250,0.45)">
-        <div class="video-shell">
-          <video controls playsinline preload="metadata" poster="01_playbook_hero_walkthrough.jpg">
-            <source src="playbook-voice-test-aoede-11s.mp4" type="video/mp4" />
-          </video>
-        </div>
-        <div class="meta">
-          <div>
-            <h3>Take B · Gemini Aoede (Bright, Upbeat Creator Vibe · 11.0s)</h3>
-            <p>Closer to Claudia's lively creator energy + same voiceover-carved music bed</p>
-          </div>
-          <a class="dl" href="playbook-voice-test-aoede-11s.mp4" download>Download MP4</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="video-hero" aria-label="26-Second Animated Playbook Walkthrough Video">
+  <section id="claudia-video" class="video-hero" aria-label="40-Second Claudia Playbook Walkthrough">
     <div class="video-shell">
       <video controls playsinline preload="metadata" poster="01_playbook_hero_walkthrough.jpg">
-        <source src="playbook-walkthrough-full-26s.mp4" type="video/mp4" />
+        <source src="playbook-walkthrough-claudia-40s.mp4" type="video/mp4" />
       </video>
     </div>
     <div class="video-bar">
       <div>
-        <h2 style="font-size:18px;font-weight:800;letter-spacing:-0.02em;">26-Second Full Playbook Walkthrough (All 6 Sections + Branded Outro)</h2>
-        <p style="font-size:13.5px;color:rgba(232,230,247,0.74);margin-top:4px;">Rendered via HyperFrames (1920×1080 @ 30fps, 14/14 contrast check passed). Silent autoplay-ready for Discord &amp; WhatsApp.</p>
+        <h2 style="font-size:19px;font-weight:800;letter-spacing:-0.02em;">40s Full Playbook Walkthrough · Claudia Voice + Minimal Dark Ambient + UI Ticks</h2>
+        <p style="font-size:13.5px;color:rgba(232,230,247,0.76);margin-top:4px;">Every single slide cut locked to Claudia's natural breath pauses · Studio loudnorm (-15 LUFS) · HyperFrames Voiceover Carve on a sparse dark ambient bed.</p>
         <div class="pill-row">
-          <span class="pill green">7.5 MB · Discord &lt;10 MB Native Upload</span>
-          <span class="pill">26.0s · 8 Animated Scenes</span>
-          <span class="pill">Zero Compliance Flags · Official Branding</span>
+          <span class="pill green">Claudia (Grok Bot) · Exact Cut Sync</span>
+          <span class="pill">39.8s · 1920×1080 @ 30fps</span>
+          <span class="pill">0 Lint / Layout / Audio Warnings</span>
         </div>
       </div>
-      <a class="btn violet" href="playbook-walkthrough-full-26s.mp4" download="Peptide-Tracker-Playbook-Walkthrough-26s.mp4">Download MP4 (7.5 MB) ↓</a>
+      <a class="btn violet" href="playbook-walkthrough-claudia-40s.mp4" download="Peptide-Tracker-Playbook-Walkthrough-Claudia.mp4">Download Claudia MP4 ↓</a>
     </div>
   </section>
+
+  <div class="alt-row">
+    <div class="card">
+      <div class="video-shell">
+        <video controls playsinline preload="metadata" poster="01_playbook_hero_walkthrough.jpg">
+          <source src="playbook-walkthrough-claudia-nomusic-40s.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="meta">
+        <div>
+          <h3>Alt Cut · Claudia Voice Only (Zero Music · 39.8s)</h3>
+          <p>Pure mastered Claudia voiceover with zero background track — compare directly</p>
+        </div>
+        <a class="dl" href="playbook-walkthrough-claudia-nomusic-40s.mp4" download>Download MP4</a>
+      </div>
+    </div>
+    <div class="card">
+      <div class="video-shell">
+        <video controls playsinline preload="metadata" poster="01_playbook_hero_walkthrough.jpg">
+          <source src="playbook-walkthrough-full-26s.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="meta">
+        <div>
+          <h3>Silent Loop Cut · Autoplay Preview (26.0s)</h3>
+          <p>Fast muted version for silent Discord/WhatsApp feed autoplay</p>
+        </div>
+        <a class="dl" href="playbook-walkthrough-full-26s.mp4" download>Download MP4</a>
+      </div>
+    </div>
+  </div>
 
   <div class="section-head">
     <h2>All 7 Nano Banana Walkthrough Graphics (1344×756 HD)</h2>
